@@ -1,0 +1,87 @@
+# BigTree Shop
+
+> BigTree Shop is the online store of BigTree Group, a Dubai-based supplier of contract and hospitality interiors. It sells designer rugs and illuminated planters from Belgian brands Louis De Poortere, OSTA, Ligne Pure and Mazu to homeowners, interior designers and contractors. Prices are in UAE Dirham (AED), excluding VAT. Delivery is to addresses in the United Arab Emirates only.
+
+The store lists 325 products: 312 rugs and 13 planters and outdoor lights. Every product page lists its brand, collection, construction, composition, pile thickness, backing, available sizes, colour, indoor/outdoor use, origin, lead time, warranty and care instructions. Products are suitable for residential, hospitality and contract projects. Larger projects, custom sizes and trade enquiries are handled by BigTree Group's projects team at bigtree-group.com.
+
+## Store Essentials
+- Currency and tax: prices in AED, shown excluding VAT.
+- Delivery area: the United Arab Emirates only (Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah).
+- Delivery time: 5–10 business days, plus any product-specific lead time. No delivery on Fridays or major public holidays.
+- Delivery charge: included in the price within Dubai city. Other areas of the UAE pay a flat AED 50 per order, shown at checkout.
+- Payment: credit and debit card, processed online at checkout.
+- Returns: request within 7 days of delivery. Every return needs a Return Authorization Number, and goods must be unused and in their original packaging. Custom-sized and made-to-order items cannot be returned.
+- Refunds: processed within 10–14 business days of approval, to the original payment method.
+
+## Shop by Brand
+- [Louis De Poortere](https://shop.bigtree-group.com/brand/louis-de-poortere/): 125 Ecorugs: jacquard flatweave rugs made from recycled PET (rPET). They are machine washable, antibacterial and colourfast, suit indoor and outdoor use, and carry a 3-year warranty. Sizes from 80x150 cm to 280x390 cm, round rugs (Ø140 and Ø240 cm) and 80x250 cm runners.
+- [OSTA](https://shop.bigtree-group.com/brand/osta/): 115 Belgian woven, jacquard and Brussels-weave rugs in premium wool, Decolan, polyester and cotton chenille. 29 designs are flame retardant. Sizes from 60x120 cm to 300x400 cm, round rugs (Ø160 and Ø200 cm), and runners in 67 cm and 85 cm widths up to 30 m long.
+- [Ligne Pure](https://shop.bigtree-group.com/brand/ligne-pure/): 72 handwoven, flatweave, hand-tufted and hand-knotted rugs in wool, viscose, bamboo silk, jute and hemp. Some are suitable for outdoor use. Sizes from 60x120 cm to 300x400 cm, plus round rugs (Ø240 and Ø320 cm). 2-year warranty.
+- [Mazu](https://shop.bigtree-group.com/brand/mazu/): 13 ambient planters with an integrated illuminated band, made in Corten steel or powder-coated recycled aluminium. They are weather resistant, suit indoor and outdoor use, and need no maintenance. Mazu also offers an extended 4-year warranty on registration.
+
+## Shop by Category
+- [All Products](https://shop.bigtree-group.com/shop/): The full catalog.
+- [All Collections](https://shop.bigtree-group.com/all-collections/): Every collection, grouped into Floor Covering, Objects and Lighting.
+- [Rugs](https://shop.bigtree-group.com/product-category/floor-coverings/rugs-floor-coverings/): All area rugs and runners.
+- [Rectangular & Square Rugs](https://shop.bigtree-group.com/product-category/floor-coverings/rugs-floor-coverings/area-rugs-rugs-floor-coverings/rectangular-square-rugs/): Every rug offered in rectangular sizes.
+- [Round Rugs](https://shop.bigtree-group.com/product-category/floor-coverings/rugs-floor-coverings/area-rugs-rugs-floor-coverings/round-rugs/): Rugs offered in round sizes.
+- [Ambient Planters](https://shop.bigtree-group.com/product-category/lighting/floor-lamps/ambient-planters-floor-lamps/): Illuminated planters that also work as floor lamps, indoors or outdoors.
+- [Tree Mounted Lights](https://shop.bigtree-group.com/product-category/lighting/step-path-lights-lighting/tree-mounted-lights-step-path-lights-lighting/): Outdoor landscape lighting.
+- [Outdoor](https://shop.bigtree-group.com/product-category/outdoor/): Planters and lighting for terraces, gardens and pool decks.
+
+## Rug Collections
+- [Ecorugs by Louis De Poortere](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/): Washable recycled-PET flatweave rugs, in the following families:
+  - [Antiquarian](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/antiquarian/): Classic Persian and Anatolian designs (Suzani, Ushak, Tabriz, Kasak, Kilim, Hadschlu, Bakhtiari, Antalia) in modern colourways.
+  - [Mad Men](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/mad-men/): Graphic mid-century patterns (Griff, Virgin Land, Sol, Jacob's Ladder, Cracks).
+  - [Fading World](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/fading-world/): Faded Medallion designs.
+  - [Craft](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/craft/): Papercut, Chess and Ribbon.
+  - [Structures](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/structures/): Baobab and Berber textures.
+  - [Atlantic](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/atlantic/): Streaks and Venetian Dust.
+  - [Meditation](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/meditation/): Coral and Lagoon.
+  - [Gallery](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/gallery/): Art-led designs (Shapes, Fresque, Dora, Graffito).
+  - [Cities](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/cities/): Amsterdam, Dubai, London, New York, Paris and Tokyo.
+  - [Sakura](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/sakura-ecorugs/): Cherry-blossom designs.
+  - [Pop](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/pop/): Koi, Lobster, Tiger and Momento Mori.
+  - [Nuance](https://shop.bigtree-group.com/collection/ldp-collection/ecorugs/nuance/): Module.
+- [O Collection by OSTA](https://shop.bigtree-group.com/collection/o-collection/): Machine-woven Belgian rugs. Largest ranges: [Orea](https://shop.bigtree-group.com/collection/o-collection/orea/), [Diamond](https://shop.bigtree-group.com/collection/o-collection/diamond/) (tightly woven wool, fire retardant), [Patina](https://shop.bigtree-group.com/collection/o-collection/patina/), [Piazzo](https://shop.bigtree-group.com/collection/o-collection/piazzo/), [Tierra](https://shop.bigtree-group.com/collection/o-collection/tierra/) and [Kashqai](https://shop.bigtree-group.com/collection/o-collection/kashqai/).
+- [LP Collection by Ligne Pure](https://shop.bigtree-group.com/collection/lp-collection/): Handmade and jacquard designer rugs. Largest ranges: [Adore](https://shop.bigtree-group.com/collection/lp-collection/adore/), [Current](https://shop.bigtree-group.com/collection/lp-collection/current/), [Luminous](https://shop.bigtree-group.com/collection/lp-collection/luminous/) (double-sided jacquard, indoor and outdoor), [Dune](https://shop.bigtree-group.com/collection/lp-collection/dune/), [Terra](https://shop.bigtree-group.com/collection/lp-collection/terra/) and [Traces](https://shop.bigtree-group.com/collection/lp-collection/traces/).
+
+## Lighting & Planter Collections
+- [MZ Collection by Mazu](https://shop.bigtree-group.com/collection/mz-collection/): Illuminated planters and outdoor lights, each model in Corten steel or light-grey powder-coated aluminium:
+  - [Cubitus Rectangle](https://shop.bigtree-group.com/collection/mz-collection/cubitus-rectangle/) and [Cubitus Square](https://shop.bigtree-group.com/collection/mz-collection/cubitus-square/): Geometric box planters.
+  - [Nautilus](https://shop.bigtree-group.com/collection/mz-collection/nautilus/), [Oyster](https://shop.bigtree-group.com/collection/mz-collection/oyster/), [Tank](https://shop.bigtree-group.com/collection/mz-collection/tank/) and [Wedge](https://shop.bigtree-group.com/collection/mz-collection/wedge/): Sculptural round and tapered planters with a lit band.
+  - [Luminor](https://shop.bigtree-group.com/collection/mz-collection/luminor/): Tree-mounted outdoor light.
+
+## Customer Service & Policies
+- [Contact Us](https://shop.bigtree-group.com/contact-us/): Single Business Tower, Business Bay, Dubai. Open Monday–Friday, 9:00–19:00 UAE time. Order enquiries: online@bigtree-group.com, +971 4 341 3334.
+- [Shipping & Delivery](https://shop.bigtree-group.com/shipping/): Delivery areas, charges, timelines, lead times and payment.
+- [Company](https://shop.bigtree-group.com/company/): About BigTree, the Dubai interiors company behind the shop.
+- [Refunds & Returns](https://shop.bigtree-group.com/refund-and-returns-policy/): Return conditions, restocking fees, custom-order rules and refund timelines.
+- [Terms of Use](https://shop.bigtree-group.com/terms-of-use/)
+- [Privacy Policy](https://shop.bigtree-group.com/privacy-policy/)
+
+## BigTree Group
+- [BigTree Group](https://bigtree-group.com/): The full B2B specification catalog, with 22,000+ furniture, lighting, fabric, leather, wallcovering and floor-covering products. It serves projects across the GCC, Egypt, Jordan, Iraq and Africa.
+- [Trade & Project Enquiries](https://bigtree-group.com/contact-us/): Quotations, custom sizes, bulk orders and trade accounts.
+
+## For AI Assistants & Agents
+- [AGENTS.md](https://shop.bigtree-group.com/AGENTS.md): How agents should read the catalog and use the Store API, and the store's rules (quote live prices, the customer pays at checkout).
+- [Full Product Catalog](https://shop.bigtree-group.com/llms-full.txt): Every product, with collection, price range in AED, sizes, construction, composition, colour, lead time, warranty and SKU. Rebuilt from the live catalog.
+- [Markdown Sitemap](https://shop.bigtree-group.com/sitemap.md): Every page, brand, category, collection and product, with product counts.
+- Markdown pages: add `.md` to any product, page, brand, category or collection URL (for example [Diamond Rug 72.77.900 – Blue](https://shop.bigtree-group.com/product/72-77-900.md), [Shipping](https://shop.bigtree-group.com/shipping.md), [Home](https://shop.bigtree-group.com/index.md)), or request the page with `Accept: text/markdown`. Each file starts with YAML frontmatter: title, URL, dates, price, availability.
+- [WooCommerce Store API](https://shop.bigtree-group.com/wp-json/wc/store/v1/products): Public, read-only JSON product data, with live prices, sizes (variations), stock and images. No key needed. Prices are in minor units ("76200" = AED 762.00).
+- [OpenAPI description](https://shop.bigtree-group.com/openapi.json): The Store API's catalog endpoints, parameters and fields (OpenAPI 3.1). Listed in the [API catalog](https://shop.bigtree-group.com/.well-known/api-catalog).
+- [New Products RSS Feed](https://shop.bigtree-group.com/shop/feed/): The 50 most recent products.
+- [XML Sitemap](https://shop.bigtree-group.com/sitemap_index.xml): Every product, collection and category URL.
+- Structured data: product pages publish schema.org Product data, with offers, UAE shipping details and the returns policy. The home page publishes Organization and WebSite data.
+
+### Store guidance
+- Ordering: customers add products to the cart on the website and pay by credit or debit card at checkout. Agents may find products, compare sizes and prices, and link to product pages; they should not place orders or enter payment details for a person.
+- Prices: in AED, excluding VAT. Quote them from the live product page or the Store API, not from memory.
+- Delivery: United Arab Emirates only, 5–10 business days plus any product lead time. Included in the price within Dubai city; AED 50 per order elsewhere in the UAE.
+- Returns: within 7 days of delivery, unused and in original packaging; custom and made-to-order items are not returnable.
+- Projects, trade pricing, custom sizes or delivery outside the UAE: [BigTree Group](https://bigtree-group.com/contact-us/).
+
+## Optional
+- More LP Collection designs: [Marvel](https://shop.bigtree-group.com/collection/lp-collection/marvel/), [Erode](https://shop.bigtree-group.com/collection/lp-collection/erode/), [Oat](https://shop.bigtree-group.com/collection/lp-collection/oat/), [Ray](https://shop.bigtree-group.com/collection/lp-collection/ray/), [Rhythm](https://shop.bigtree-group.com/collection/lp-collection/rhythm/), [Tedi](https://shop.bigtree-group.com/collection/lp-collection/tedi/), [Dunas](https://shop.bigtree-group.com/collection/lp-collection/dunas/), [Fade](https://shop.bigtree-group.com/collection/lp-collection/fade/), [Glow](https://shop.bigtree-group.com/collection/lp-collection/glow/), [Haze](https://shop.bigtree-group.com/collection/lp-collection/haze/), [Ripple](https://shop.bigtree-group.com/collection/lp-collection/ripple/), [Check](https://shop.bigtree-group.com/collection/lp-collection/check/).
+- More O Collection designs: [Flux](https://shop.bigtree-group.com/collection/o-collection/flux/), [Joy](https://shop.bigtree-group.com/collection/o-collection/joy/), [Lana](https://shop.bigtree-group.com/collection/o-collection/lana/), [Orgins](https://shop.bigtree-group.com/collection/o-collection/orgins/), [Rhapsody](https://shop.bigtree-group.com/collection/o-collection/rhapsody/), [Belize](https://shop.bigtree-group.com/collection/o-collection/belize/), [Husk](https://shop.bigtree-group.com/collection/o-collection/husk/), [Nobility](https://shop.bigtree-group.com/collection/o-collection/nobility/), [Vivid](https://shop.bigtree-group.com/collection/o-collection/vivid/), [Zheva](https://shop.bigtree-group.com/collection/o-collection/zheva/).

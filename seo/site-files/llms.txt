@@ -1,0 +1,78 @@
+# BigTree Group
+
+> Comprehensive B2B/B2C sourcing library and specification platform for curated contract furniture, outdoor furniture, architectural lighting, premium leathers, performance fabrics, acoustic wallcoverings, and fine art for hospitality, contract, workplace, and residential projects. BigTree Group supplies and delivers to projects across the GCC (Saudi Arabia, the UAE, Qatar, Kuwait, Bahrain, Oman), Egypt, Jordan, Iraq, and key African markets.
+
+BigTree's catalog lists 22,000+ products. Every product page carries its technical specifications and a Frequently Asked Questions section (also published as FAQPage structured data). The FAQ covers regional delivery, contract and hospitality suitability, fire ratings, composition, origin, minimum order quantity, and care. Answers are drawn from each product's own data.
+
+## Regions Served
+- Saudi Arabia (KSA): Riyadh, Jeddah, Dammam, Al Khobar.
+- United Arab Emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah.
+- Wider GCC: Qatar (Doha), Kuwait (Kuwait City), Bahrain (Manama), Oman (Muscat).
+- Levant, Egypt & Iraq: Egypt (Cairo, Alexandria), Jordan (Amman), Iraq (Baghdad, Erbil and the Kurdistan Region).
+- Africa: South Africa (Johannesburg), Kenya (Nairobi), Tanzania (Dar es Salaam).
+
+## Catalog & Core Brand Selections
+- [All Selections](https://bigtree-group.com/all-selections/): Browse all 25+ curated brand collections and material libraries.
+- [DK Selection](https://bigtree-group.com/collection/dk-selection/): Premium fabrics, bouclé, woven textiles, drapery, and velvets.
+- [DD Selection](https://bigtree-group.com/collection/dd-selection/): Contemporary furniture, architectural lighting, soft accents, and fine arts.
+- [ELT Selection](https://bigtree-group.com/collection/elt-selection/): Contract upholstery leather, aniline, nappa, and performance fabrics.
+- [BNT Selection](https://bigtree-group.com/collection/bnt-selection/): Sustainable materials, 3D-printed lighting, and architectural tiles.
+- [GRTN Selection](https://bigtree-group.com/collection/grtn-selection/): Outdoor furniture sets, loungers, daybeds, and modular seating.
+- [HD Selection](https://bigtree-group.com/collection/hd-selection/): Commercial dining tables, chairs, and hospitality seating.
+- [STLZ Selection](https://bigtree-group.com/collection/stlz-selection/): Premium upholstery leathers, natural grain, and velvet collections.
+- [KAN Selection](https://bigtree-group.com/collection/kan-selection/): Curated acoustic and textile wallcoverings (Timeless & Unlimited lines).
+- [LDP Selection](https://bigtree-group.com/collection/ldp-selection/): Handwoven area rugs, runners, and all-weather Ecorugs.
+- [ND Selection](https://bigtree-group.com/collection/nd-selection/): Architectural outdoor furniture, lounge chairs, and ottomans.
+- [PG Selection](https://bigtree-group.com/collection/pg-selection/): Performance contract upholstery and healthcare/hospitality textiles.
+- [MZ Selection](https://bigtree-group.com/collection/mz-selection/): Architectural lighting, ambient planters, and decorative outdoor vessels.
+
+## All Product Departments
+- [Furniture](https://bigtree-group.com/product-category/furniture/): Sofas, lounge chairs, dining chairs, stools, dining and lounge tables, bathroom fixtures, storage, and bedroom furniture.
+- [Outdoor](https://bigtree-group.com/product-category/outdoor-2/): Outdoor sofas, lounge and dining seating, tables, parasols, landscape lighting, and architectural planters.
+- [Fabrics](https://bigtree-group.com/product-category/fabrics/): Woven, velvet, bouclé, jacquard, chenille, drapery (dimout and blackout), sheers and voiles, faux leather, outdoor fabrics, and trimmings.
+- [Leathers](https://bigtree-group.com/product-category/leathers/): Natural grain, nappa, pure aniline, semi-aniline, pigmented, and embossed leather.
+- [Lighting](https://bigtree-group.com/product-category/lighting/): Pendants, wall lights, ceiling mounts, table lamps, floor lamps, bollard, flood, and inground lights.
+- [Floor Coverings](https://bigtree-group.com/product-category/floor-coverings/): Handwoven area rugs, runners, flatweave, handtufted, and acoustic carpet solutions.
+- [Wallcoverings](https://bigtree-group.com/product-category/wallcoverings/): Textile and acoustic wallcoverings, geometric textures, and architectural wall cladding and tiles.
+- [Objects](https://bigtree-group.com/product-category/objects/): Decorative accents, tableware, planters, vases, bedding, bath accessories, and HORECA guestroom and restaurant sets.
+- [Fine Arts](https://bigtree-group.com/product-category/objects/fine-arts/): Curated wall art and sculptures.
+
+## Project Sectors & Applications
+- [Hospitality Sourcing](https://bigtree-group.com/features/hospitality/): Contract specifications for hotels, resorts, and restaurants.
+- [Contract Projects](https://bigtree-group.com/features/contract/): Commercial-grade products with fire ratings and abrasion data for contract interiors.
+- [Workplace](https://bigtree-group.com/features/workplace/): Office and workspace furniture, upholstery, and acoustic finishes.
+- [Healthcare](https://bigtree-group.com/features/healthcare/): Cleanable, antibacterial, and flame-retardant materials for healthcare interiors.
+- [Outdoor](https://bigtree-group.com/features/outdoor/): Weather-resistant furniture, fabrics, and lighting for terraces, pools, and landscapes.
+- [Residential Projects](https://bigtree-group.com/features/residential/): High-end residential interiors and private villas.
+
+## Product Page Information
+- Technical specifications: composition, weight, size, origin, minimum order quantity, and maintenance & care.
+- Performance data, where tested: fire ratings (e.g. EN 1021, BS 5852, EN 13773, NFPA 260), abrasion resistance (Martindale), colour fastness, pilling, and seam slippage.
+- FAQ section with FAQPage structured data on product and collection pages.
+- "Pairs Well With" links to complementary categories (e.g. dining tables → dining chairs, velvet upholstery, pendants) and to each product's full collection.
+
+## For AI Assistants & Agents
+- [AGENTS.md](https://bigtree-group.com/AGENTS.md): How agents should use this library, and its rules: prices are not published, quotations and samples go through the trade team.
+- Markdown pages: add `.md` to any product, category, Selection or collection URL (for example [Side Table S – Beige](https://bigtree-group.com/product/novi-side-table-s-beige.md), [Fabrics](https://bigtree-group.com/product-category/fabrics.md), [DK Selection](https://bigtree-group.com/collection/dk-selection.md), [Home](https://bigtree-group.com/index.md)), or request the page with `Accept: text/markdown`. Product files list every specification; category and Selection files list their products, 300 at a time.
+- [Full guide (llms-full.txt)](https://bigtree-group.com/llms-full.txt): the long version of this file: every product category, brand, Selection and collection with its description, plus the policies.
+- [Markdown sitemap](https://bigtree-group.com/sitemap.md): every page, category, brand, Selection and collection, with links to their Markdown versions.
+- [XML Sitemap](https://bigtree-group.com/sitemap_index.xml): Every product, collection and category URL.
+- [auth.md](https://bigtree-group.com/auth.md): reading needs no sign-in; agents do not create accounts or sign in for a person.
+- [OpenAPI description](https://bigtree-group.com/openapi.json) and [API catalog](https://bigtree-group.com/.well-known/api-catalog): read-only REST endpoints for pages, posts and site search.
+- Pricing: on request. Never quote or estimate prices; send buyers to [Trade Support](https://bigtree-group.com/contact-us/) (info@bigtree-group.com, +971 4 341 3334).
+
+## Agentic capabilities
+
+- [WooCommerce Store API](https://bigtree-group.com/wp-json/wc/store/v1): Browse products and use the cart. See the [Store API documentation](https://developer.woocommerce.com/docs/apis/store-api/).
+- [Universal Commerce Protocol (UCP) profile](https://bigtree-group.com/.well-known/ucp): search products, look up products, build a cart. Version 2026-04-08. Checkout is completed on the store, not through UCP.
+- [Merchant MCP](https://bigtree-group.com/wp-json/mcp/mcp-adapter-default-server): For authorized store management; authentication is required.
+
+## Policies
+
+- [Terms and conditions](https://bigtree-group.com/terms-of-use/)
+- [Refund and returns](https://bigtree-group.com/refund-and-returns-policy/)
+- [Privacy policy](https://bigtree-group.com/privacy-policy/)
+
+## Trade & Company Inquiries
+- [Storefront](https://shop.bigtree-group.com/): Product catalog and order inquiries.
+- [Trade Support & Custom Inquiries](https://bigtree-group.com/contact-us/): Specifier assistance, quotations, delivery schedules, custom requests, and trade accounts.

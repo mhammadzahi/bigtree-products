@@ -1,0 +1,534 @@
+{
+ "from_product": 18499,
+ "variations": [
+  {
+   "id": 18595,
+   "type": "variation",
+   "date_created": "2026-04-20T19:04:48",
+   "date_created_gmt": "2026-04-20T15:04:48",
+   "date_modified": "2026-04-27T18:19:40",
+   "date_modified_gmt": "2026-04-27T14:19:40",
+   "description": "",
+   "permalink": "https://shop.bigtree-group.com/product/corten-steel-2/?attribute_pa_size=dia-115x75-cm",
+   "sku": "BGTQ.MZ.OYSTER.02.CORTEN.DIA85",
+   "global_unique_id": "",
+   "mpn": "",
+   "price": "6517",
+   "regular_price": "6517",
+   "sale_price": "",
+   "date_on_sale_from": null,
+   "date_on_sale_from_gmt": null,
+   "date_on_sale_to": null,
+   "date_on_sale_to_gmt": null,
+   "on_sale": false,
+   "status": "publish",
+   "purchasable": true,
+   "virtual": false,
+   "downloadable": false,
+   "downloads": [],
+   "download_limit": -1,
+   "download_expiry": -1,
+   "tax_status": "taxable",
+   "tax_class": "",
+   "manage_stock": false,
+   "stock_quantity": null,
+   "stock_status": "instock",
+   "backorders": "no",
+   "backorders_allowed": false,
+   "backordered": false,
+   "low_stock_amount": null,
+   "weight": "",
+   "dimensions": {
+    "length": "115",
+    "width": "115",
+    "height": "75"
+   },
+   "shipping_class": "",
+   "shipping_class_id": 0,
+   "image": {
+    "id": 17386,
+    "date_created": "2026-01-28T17:58:12",
+    "date_created_gmt": "2026-01-28T09:58:12",
+    "date_modified": "2026-08-03T00:59:00",
+    "date_modified_gmt": "2026-08-02T16:59:00",
+    "src": "https://shop.bigtree-group.com/wp-content/uploads/2026/01/CUBITUS-SQUARE.jpg",
+    "name": "CUBITUS-SQUARE.jpg",
+    "alt": "Corten Steel | Ambient Planters"
+   },
+   "gallery_image_ids": [],
+   "attributes": [
+    {
+     "id": 18,
+     "name": "Size",
+     "slug": "pa_size",
+     "option": "Dia.115x75 cm"
+    }
+   ],
+   "menu_order": 1,
+   "meta_data": [
+    {
+     "id": 514703,
+     "key": "_temp_collection_skus",
+     "value": ""
+    },
+    {
+     "id": 514704,
+     "key": "_temp_related_skus",
+     "value": ""
+    },
+    {
+     "id": 514705,
+     "key": "type",
+     "value": ""
+    },
+    {
+     "id": 514706,
+     "key": "size",
+     "value": ""
+    },
+    {
+     "id": 514707,
+     "key": "weight",
+     "value": ""
+    },
+    {
+     "id": 514708,
+     "key": "color",
+     "value": ""
+    },
+    {
+     "id": 514709,
+     "key": "brand",
+     "value": ""
+    },
+    {
+     "id": 514710,
+     "key": "origin",
+     "value": ""
+    },
+    {
+     "id": 514711,
+     "key": "primary_material",
+     "value": ""
+    },
+    {
+     "id": 514712,
+     "key": "primary_finish",
+     "value": ""
+    },
+    {
+     "id": 514713,
+     "key": "secondary_material",
+     "value": ""
+    },
+    {
+     "id": 514714,
+     "key": "secondary_finish",
+     "value": ""
+    },
+    {
+     "id": 514715,
+     "key": "Lighting",
+     "value": ""
+    },
+    {
+     "id": 514716,
+     "key": "environment",
+     "value": ""
+    },
+    {
+     "id": 514717,
+     "key": "project",
+     "value": ""
+    },
+    {
+     "id": 514718,
+     "key": "flame_retardant",
+     "value": ""
+    },
+    {
+     "id": 514719,
+     "key": "structural_compliance",
+     "value": ""
+    },
+    {
+     "id": 514720,
+     "key": "thermal_resistance",
+     "value": ""
+    },
+    {
+     "id": 514721,
+     "key": "weather_resistance",
+     "value": ""
+    },
+    {
+     "id": 514722,
+     "key": "antibacterial",
+     "value": ""
+    },
+    {
+     "id": 514723,
+     "key": "other_certifications",
+     "value": ""
+    },
+    {
+     "id": 514724,
+     "key": "maintenance_&_care",
+     "value": ""
+    },
+    {
+     "id": 514725,
+     "key": "warranty",
+     "value": ""
+    },
+    {
+     "id": 514726,
+     "key": "minimum_order_quantity",
+     "value": ""
+    },
+    {
+     "id": 514727,
+     "key": "lead_time",
+     "value": ""
+    },
+    {
+     "id": 514728,
+     "key": "price_tier",
+     "value": ""
+    },
+    {
+     "id": 514729,
+     "key": "note",
+     "value": ""
+    }
+   ],
+   "name": "Dia.115x75 cm",
+   "parent_id": 18499,
+   "customs_commodity_code": null,
+   "customs_country_of_origin": null,
+   "customs_description": null,
+   "_links": {
+    "self": [
+     {
+      "href": "https://shop.bigtree-group.com/wp-json/wc/v3/products/18499/variations/18595",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://shop.bigtree-group.com/wp-json/wc/v3/products/18499/variations"
+     }
+    ],
+    "up": [
+     {
+      "href": "https://shop.bigtree-group.com/wp-json/wc/v3/products/18499"
+     }
+    ]
+   }
+  },
+  {
+   "id": 18594,
+   "type": "variation",
+   "date_created": "2026-04-20T19:04:48",
+   "date_created_gmt": "2026-04-20T15:04:48",
+   "date_modified": "2026-04-27T18:19:40",
+   "date_modified_gmt": "2026-04-27T14:19:40",
+   "description": "",
+   "permalink": "https://shop.bigtree-group.com/product/corten-steel-2/?attribute_pa_size=dia-85x55-cm",
+   "sku": "BGTQ.MZ.OYSTER.02.CORTEN.DIA115",
+   "global_unique_id": "",
+   "mpn": "",
+   "price": "11151",
+   "regular_price": "11151",
+   "sale_price": "",
+   "date_on_sale_from": null,
+   "date_on_sale_from_gmt": null,
+   "date_on_sale_to": null,
+   "date_on_sale_to_gmt": null,
+   "on_sale": false,
+   "status": "publish",
+   "purchasable": true,
+   "virtual": false,
+   "downloadable": false,
+   "downloads": [],
+   "download_limit": -1,
+   "download_expiry": -1,
+   "tax_status": "taxable",
+   "tax_class": "",
+   "manage_stock": false,
+   "stock_quantity": null,
+   "stock_status": "instock",
+   "backorders": "no",
+   "backorders_allowed": false,
+   "backordered": false,
+   "low_stock_amount": null,
+   "weight": "",
+   "dimensions": {
+    "length": "85",
+    "width": "85",
+    "height": "55"
+   },
+   "shipping_class": "",
+   "shipping_class_id": 0,
+   "image": {
+    "id": 17386,
+    "date_created": "2026-01-28T17:58:12",
+    "date_created_gmt": "2026-01-28T09:58:12",
+    "date_modified": "2026-08-03T00:59:00",
+    "date_modified_gmt": "2026-08-02T16:59:00",
+    "src": "https://shop.bigtree-group.com/wp-content/uploads/2026/01/CUBITUS-SQUARE.jpg",
+    "name": "CUBITUS-SQUARE.jpg",
+    "alt": "Corten Steel | Ambient Planters"
+   },
+   "gallery_image_ids": [],
+   "attributes": [
+    {
+     "id": 18,
+     "name": "Size",
+     "slug": "pa_size",
+     "option": "Dia.85x55 cm"
+    }
+   ],
+   "menu_order": 2,
+   "meta_data": [
+    {
+     "id": 514653,
+     "key": "_temp_collection_skus",
+     "value": ""
+    },
+    {
+     "id": 514654,
+     "key": "_temp_related_skus",
+     "value": ""
+    },
+    {
+     "id": 514655,
+     "key": "type",
+     "value": ""
+    },
+    {
+     "id": 514656,
+     "key": "size",
+     "value": ""
+    },
+    {
+     "id": 514657,
+     "key": "weight",
+     "value": ""
+    },
+    {
+     "id": 514658,
+     "key": "color",
+     "value": ""
+    },
+    {
+     "id": 514659,
+     "key": "brand",
+     "value": ""
+    },
+    {
+     "id": 514660,
+     "key": "origin",
+     "value": ""
+    },
+    {
+     "id": 514661,
+     "key": "primary_material",
+     "value": ""
+    },
+    {
+     "id": 514662,
+     "key": "primary_finish",
+     "value": ""
+    },
+    {
+     "id": 514663,
+     "key": "secondary_material",
+     "value": ""
+    },
+    {
+     "id": 514664,
+     "key": "secondary_finish",
+     "value": ""
+    },
+    {
+     "id": 514665,
+     "key": "Lighting",
+     "value": ""
+    },
+    {
+     "id": 514666,
+     "key": "environment",
+     "value": ""
+    },
+    {
+     "id": 514667,
+     "key": "project",
+     "value": ""
+    },
+    {
+     "id": 514668,
+     "key": "flame_retardant",
+     "value": ""
+    },
+    {
+     "id": 514669,
+     "key": "structural_compliance",
+     "value": ""
+    },
+    {
+     "id": 514670,
+     "key": "thermal_resistance",
+     "value": ""
+    },
+    {
+     "id": 514671,
+     "key": "weather_resistance",
+     "value": ""
+    },
+    {
+     "id": 514672,
+     "key": "antibacterial",
+     "value": ""
+    },
+    {
+     "id": 514673,
+     "key": "other_certifications",
+     "value": ""
+    },
+    {
+     "id": 514674,
+     "key": "maintenance_&_care",
+     "value": ""
+    },
+    {
+     "id": 514675,
+     "key": "warranty",
+     "value": ""
+    },
+    {
+     "id": 514676,
+     "key": "minimum_order_quantity",
+     "value": ""
+    },
+    {
+     "id": 514677,
+     "key": "lead_time",
+     "value": ""
+    },
+    {
+     "id": 514678,
+     "key": "price_tier",
+     "value": ""
+    },
+    {
+     "id": 514679,
+     "key": "note",
+     "value": ""
+    }
+   ],
+   "name": "Dia.85x55 cm",
+   "parent_id": 18499,
+   "customs_commodity_code": null,
+   "customs_country_of_origin": null,
+   "customs_description": null,
+   "_links": {
+    "self": [
+     {
+      "href": "https://shop.bigtree-group.com/wp-json/wc/v3/products/18499/variations/18594",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://shop.bigtree-group.com/wp-json/wc/v3/products/18499/variations"
+     }
+    ],
+    "up": [
+     {
+      "href": "https://shop.bigtree-group.com/wp-json/wc/v3/products/18499"
+     }
+    ]
+   }
+  }
+ ],
+ "target_product_attributes": [
+  {
+   "id": 23,
+   "name": "Type",
+   "slug": "pa_types",
+   "position": 0,
+   "visible": true,
+   "variation": false,
+   "options": [
+    "Planter"
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Color",
+   "slug": "pa_color",
+   "position": 1,
+   "visible": true,
+   "variation": false,
+   "options": [
+    "Corten"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Composition",
+   "slug": "pa_composition",
+   "position": 2,
+   "visible": true,
+   "variation": false,
+   "options": [
+    "Corten Steel"
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Features",
+   "slug": "pa_features",
+   "position": 3,
+   "visible": true,
+   "variation": false,
+   "options": [
+    "Contract",
+    "Hospitality",
+    "Indoor",
+    "Outdoor",
+    "Residential",
+    "Weather Resistance"
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Size",
+   "slug": "pa_size",
+   "position": 4,
+   "visible": true,
+   "variation": false,
+   "options": [
+    "Dia.115x75 cm",
+    "Dia.85x55 cm"
+   ]
+  }
+ ]
+}

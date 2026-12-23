@@ -1,0 +1,382 @@
+[
+ {
+  "product_id": 24120,
+  "attributes": [
+   {
+    "id": 23,
+    "name": "Type",
+    "slug": "pa_types",
+    "position": 0,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Woven"
+    ]
+   },
+   {
+    "id": 1,
+    "name": "Color",
+    "slug": "pa_color",
+    "position": 1,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Red"
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Composition",
+    "slug": "pa_composition",
+    "position": 2,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Premium Decolan"
+    ]
+   },
+   {
+    "id": 9,
+    "name": "Application",
+    "slug": "pa_application",
+    "position": 3,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Area Rugs"
+    ]
+   },
+   {
+    "id": 17,
+    "name": "Features",
+    "slug": "pa_features",
+    "position": 4,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Contract",
+     "Durability",
+     "Hospitality",
+     "Indoor",
+     "Residential"
+    ]
+   },
+   {
+    "id": 18,
+    "name": "Size",
+    "slug": "pa_size",
+    "position": 5,
+    "visible": true,
+    "variation": true,
+    "options": [
+     "135x200 cm",
+     "160x230 cm",
+     "200x290 cm",
+     "240x330 cm",
+     "280x390 cm",
+     "67x240 cm",
+     "67x330 cm",
+     "80x160 cm"
+    ]
+   }
+  ],
+  "variation": {
+   "id": 24177,
+   "status": "publish",
+   "regular_price": "0",
+   "attributes": [
+    {
+     "id": 18,
+     "name": "Size",
+     "slug": "pa_size",
+     "option": "280x390 cm"
+    }
+   ]
+  }
+ },
+ {
+  "product_id": 24119,
+  "attributes": [
+   {
+    "id": 23,
+    "name": "Type",
+    "slug": "pa_types",
+    "position": 0,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Woven"
+    ]
+   },
+   {
+    "id": 1,
+    "name": "Color",
+    "slug": "pa_color",
+    "position": 1,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Beige"
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Composition",
+    "slug": "pa_composition",
+    "position": 2,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Premium Decolan"
+    ]
+   },
+   {
+    "id": 9,
+    "name": "Application",
+    "slug": "pa_application",
+    "position": 3,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Area Rugs"
+    ]
+   },
+   {
+    "id": 17,
+    "name": "Features",
+    "slug": "pa_features",
+    "position": 4,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Contract",
+     "Durability",
+     "Hospitality",
+     "Indoor",
+     "Residential"
+    ]
+   },
+   {
+    "id": 18,
+    "name": "Size",
+    "slug": "pa_size",
+    "position": 5,
+    "visible": true,
+    "variation": true,
+    "options": [
+     "135x200 cm",
+     "160x230 cm",
+     "200x290 cm",
+     "240x330 cm",
+     "280x390 cm",
+     "67x240 cm",
+     "67x330 cm",
+     "80x160 cm"
+    ]
+   }
+  ],
+  "variation": {
+   "id": 24157,
+   "status": "publish",
+   "regular_price": "0",
+   "attributes": [
+    {
+     "id": 18,
+     "name": "Size",
+     "slug": "pa_size",
+     "option": "280x390 cm"
+    }
+   ]
+  }
+ },
+ {
+  "product_id": 24118,
+  "attributes": [
+   {
+    "id": 23,
+    "name": "Type",
+    "slug": "pa_types",
+    "position": 0,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Woven"
+    ]
+   },
+   {
+    "id": 1,
+    "name": "Color",
+    "slug": "pa_color",
+    "position": 1,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Red"
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Composition",
+    "slug": "pa_composition",
+    "position": 2,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Premium Decolan"
+    ]
+   },
+   {
+    "id": 9,
+    "name": "Application",
+    "slug": "pa_application",
+    "position": 3,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Area Rugs"
+    ]
+   },
+   {
+    "id": 17,
+    "name": "Features",
+    "slug": "pa_features",
+    "position": 4,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Contract",
+     "Durability",
+     "Hospitality",
+     "Indoor",
+     "Residential"
+    ]
+   },
+   {
+    "id": 18,
+    "name": "Size",
+    "slug": "pa_size",
+    "position": 5,
+    "visible": true,
+    "variation": true,
+    "options": [
+     "135x200 cm",
+     "160x230 cm",
+     "200x290 cm",
+     "240x330 cm",
+     "280x390 cm",
+     "67x240 cm",
+     "67x330 cm",
+     "80x160 cm"
+    ]
+   }
+  ],
+  "variation": {
+   "id": 24141,
+   "status": "publish",
+   "regular_price": "0",
+   "attributes": [
+    {
+     "id": 18,
+     "name": "Size",
+     "slug": "pa_size",
+     "option": "280x390 cm"
+    }
+   ]
+  }
+ },
+ {
+  "product_id": 24058,
+  "attributes": [
+   {
+    "id": 23,
+    "name": "Type",
+    "slug": "pa_types",
+    "position": 0,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Woven"
+    ]
+   },
+   {
+    "id": 1,
+    "name": "Color",
+    "slug": "pa_color",
+    "position": 1,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Cream"
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Composition",
+    "slug": "pa_composition",
+    "position": 2,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Premium Decolan"
+    ]
+   },
+   {
+    "id": 9,
+    "name": "Application",
+    "slug": "pa_application",
+    "position": 3,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Area Rugs"
+    ]
+   },
+   {
+    "id": 17,
+    "name": "Features",
+    "slug": "pa_features",
+    "position": 4,
+    "visible": true,
+    "variation": false,
+    "options": [
+     "Contract",
+     "Durability",
+     "Hospitality",
+     "Indoor",
+     "Residential"
+    ]
+   },
+   {
+    "id": 18,
+    "name": "Size",
+    "slug": "pa_size",
+    "position": 5,
+    "visible": true,
+    "variation": true,
+    "options": [
+     "135x200 cm",
+     "160x230 cm",
+     "200x290 cm",
+     "240x330 cm",
+     "280x390 cm",
+     "67x240 cm",
+     "67x330 cm",
+     "80x160 cm"
+    ]
+   }
+  ],
+  "variation": {
+   "id": 24124,
+   "status": "publish",
+   "regular_price": "0",
+   "attributes": [
+    {
+     "id": 18,
+     "name": "Size",
+     "slug": "pa_size",
+     "option": "280x390 cm"
+    }
+   ]
+  }
+ }
+]
