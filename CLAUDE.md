@@ -161,6 +161,11 @@ Search page semantics (`/products`, models/product.go; the category pages use `i
 - The last sync time is stored in table `sync_state` (key `woocommerce_last_sync`,
   RFC 3339 UTC). `full` writes it too. `incremental` fails until a sync time exists.
 - Writes are batched (100 products per statement set) and run in 6 workers.
+- **Slug reuse:** when a product is deleted on WooCommerce and a new one takes its
+  slug, incremental runs can't see the delete. `freeSlugs` removes the stale local row
+  before the upsert; otherwise UNIQUE(slug) makes the upsert update the old row, and
+  the new product's meta insert fails with FK error 1452. Generated variation slugs
+  get a `-v<id>` suffix instead.
 - Attribute terms with no WP id get synthetic ids in
   `[10_000_000_000, 20_000_000_000)`. Existing terms keep their id, and new ones
   start above the current maximum.

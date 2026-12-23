@@ -1034,6 +1034,9 @@ func (imp *importer) writeChunkTx(ctx context.Context, tx *sql.Tx, ps []wooProdu
 	if err := imp.touchLinked(ctx, tx, ids); err != nil { // old links: counts may drop
 		return err
 	}
+	if err := imp.freeSlugs(ctx, tx, ps); err != nil {
+		return err
+	}
 	if err := imp.upsertProducts(ctx, tx, ps); err != nil {
 		return err
 	}
@@ -1151,6 +1154,9 @@ func (imp *importer) importVariations(ctx context.Context, parent wooProduct) er
 		}
 	}
 	return imp.inTx(ctx, fmt.Sprintf("variations of %d", parent.ID), func(tx *sql.Tx) error {
+		if err := imp.uniqueVariationSlugs(ctx, tx, children); err != nil {
+			return err
+		}
 		for _, c := range chunks(children, chunkSize) {
 			if err := imp.upsertProducts(ctx, tx, c); err != nil {
 				return err
@@ -1159,6 +1165,116 @@ func (imp *importer) importVariations(ctx context.Context, parent wooProduct) er
 		_, err := tx.ExecContext(ctx, q, args...)
 		return err
 	})
+}
+
+// slugHolders returns, for the given slugs, the local rows (id, is top-level)
+// holding them that are NOT one of the given ids.
+func slugHolders(ctx context.Context, tx *sql.Tx, slugs []any, ids []int64) (map[int64]bool, error) {
+	out := map[int64]bool{}
+	if len(slugs) == 0 {
+		return out, nil
+	}
+	args := append(append([]any{}, slugs...), int64Args(ids)...)
+	rows, err := tx.QueryContext(ctx,
+		`SELECT id, parent_id IS NULL FROM products WHERE slug IN (`+placeholders(len(slugs), "?")+
+			`) AND id NOT IN (`+placeholders(len(ids), "?")+`)`, args...)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	for rows.Next() {
+		var id int64
+		var top bool
+		if err := rows.Scan(&id, &top); err != nil {
+			return nil, err
+		}
+		out[id] = top
+	}
+	return out, rows.Err()
+}
+
+// freeSlugs clears the slugs of incoming products held by other local rows.
+// WooCommerce product slugs are unique, so a different top-level row holding
+// one is stale: its product was permanently deleted (or renamed) on the store
+// and the slug reused. Incremental syncs cannot see permanent deletes, and
+// without this the upsert would update the stale row (matched on
+// UNIQUE(slug)) instead of inserting the new product. Stale top-level rows
+// are deleted (they were removed on the store; a renamed one is rewritten by
+// this same run); our generated variation slugs are renamed instead.
+func (imp *importer) freeSlugs(ctx context.Context, tx *sql.Tx, ps []wooProduct) error {
+	ids := make([]int64, len(ps))
+	slugs := make([]any, 0, len(ps))
+	for i, p := range ps {
+		ids[i] = p.ID
+		if s := truncRunes(p.Slug, 255); s != "" {
+			slugs = append(slugs, s)
+		}
+	}
+	holders, err := slugHolders(ctx, tx, slugs, ids)
+	if err != nil || len(holders) == 0 {
+		return err
+	}
+	for id, top := range holders {
+		if top {
+			if err := imp.touchLinked(ctx, tx, []int64{id}); err != nil {
+				return err
+			}
+			if _, err := tx.ExecContext(ctx, `DELETE FROM products WHERE id = ? AND id < ?`, id, csvProductIDBase); err != nil {
+				return err
+			}
+			log.Printf("  removed stale product %d: its slug now belongs to a new WooCommerce product", id)
+			continue
+		}
+		if _, err := tx.ExecContext(ctx,
+			`UPDATE products SET slug = CONCAT(LEFT(slug, 230), '-v', id) WHERE id = ?`, id); err != nil {
+			return err
+		}
+	}
+	return nil
+}
+
+// uniqueVariationSlugs gives a variation whose generated slug is already
+// taken by another row a "-v<id>" suffix (variation slugs are ours, not
+// WooCommerce's, so they yield instead of removing anything).
+func (imp *importer) uniqueVariationSlugs(ctx context.Context, tx *sql.Tx, children []wooProduct) error {
+	if len(children) == 0 {
+		return nil
+	}
+	ids := make([]int64, len(children))
+	slugs := make([]any, len(children))
+	for i, c := range children {
+		ids[i] = c.ID
+		slugs[i] = truncRunes(c.Slug, 255)
+	}
+	args := append(append([]any{}, slugs...), int64Args(ids)...)
+	rows, err := tx.QueryContext(ctx,
+		`SELECT slug FROM products WHERE slug IN (`+placeholders(len(slugs), "?")+
+			`) AND id NOT IN (`+placeholders(len(ids), "?")+`)`, args...)
+	if err != nil {
+		return err
+	}
+	taken := map[string]bool{}
+	for rows.Next() {
+		var s string
+		if err := rows.Scan(&s); err != nil {
+			rows.Close()
+			return err
+		}
+		taken[s] = true
+	}
+	rows.Close()
+	if err := rows.Err(); err != nil {
+		return err
+	}
+	seen := map[string]bool{}
+	for i := range children {
+		s := truncRunes(children[i].Slug, 255)
+		if taken[s] || seen[s] {
+			children[i].Slug = truncRunes(children[i].Slug, 230) + "-v" + strconv.FormatInt(children[i].ID, 10)
+		}
+		seen[truncRunes(children[i].Slug, 255)] = true
+	}
+	return nil
 }
 
 // deleteProducts removes products (variations cascade) and marks their terms
